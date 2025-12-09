@@ -15,7 +15,7 @@ The bank is launching a premium credit card and needs to minimize acquisition co
 
 ---
 
-## 💡 The Strategy (The "Aha!" Moment)
+## 💡 The Strategy
 Using Gap Analysis, we discovered that **Income ≠ Spending**. 
 * The "Super Rich" are actually low spenders (Savers).
 * The "Upper Middle Class" (Salaried IT Employees) are the highest utilizers of their income (51%).
